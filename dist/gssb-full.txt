@@ -12,6 +12,11 @@ google.com/search##div[data-cb-scope]
 google.com/search##div[data-aquarium]
 google.com##:matches-path(/^\/search(?:\?|$)/) div[data-cb-scope]
 google.com##:matches-path(/^\/search(?:\?|$)/) div[data-aquarium]
+! AI Overview (Dec 2026)
+google.com/search##div:has(>div>div>div[aria-level="2"][role="heading"])
+google.com/search##div[data-ly="/vise_rhs/optional_hero/1row/L/description"]
+google.com##:matches-path(/^\/search(?:\?|$)/) div:has(>div>div>div[aria-level="2"][role="heading"])
+google.com##:matches-path(/^\/search(?:\?|$)/) div[data-ly="/vise_rhs/optional_hero/1row/L/description"]
 ! Related searches and questions
 google.com/search##div#bres
 google.com/search##div[data-initq]
