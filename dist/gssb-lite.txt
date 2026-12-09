@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/SalaryTheft/gssb
 ! License: MIT
 ! Expires: 1 day
-! Last modified: 2026-10-01
+! Last modified: 2026-12-09
 
 ! AI Overview XHR
 ://www.google.com/async/folsrch?*$xhr
